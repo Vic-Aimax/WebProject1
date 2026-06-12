@@ -1,0 +1,65 @@
+.container{
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;/* Puts logo on left and menu on right */
+}
+
+nav {
+      margin-top: 1.5rem;
+    }
+nav ul{
+    display: flex;
+    list-style: none;
+    justify-content: flex-end;
+    gap: 8px;
+}
+nav ul li a{
+    text-decoration: none;
+    color: #500000;
+    transition: 0.5 ease-in;
+    
+}
+nav ul li a:hover{
+    color: black;
+    
+    padding: 15px; 
+    border-radius: 5px;
+}
+body{
+    background-color:rgb(245, 228, 201);
+    color: #500000;
+}
+
+.recipes img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border: 2px solid maroon;
+}
+.meals{
+    object-fit: cover;
+    border: 2px solid maroon;
+    gap: 300px;
+}
+.recipes {
+      display: flex;
+      justify-content: center;
+      gap: 300px;   /* <<< increased spacing */
+      margin-top: 30px;
+    }
+.Iono{
+        display: flex;
+        gap: 10px;
+        justify-content: space-between;
+}
+.Odin-recipes logo{
+    justify-content: center;
+}
+.three-column{
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+.semilore{
+    text-decoration: none;
+}
